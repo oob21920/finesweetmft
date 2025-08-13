@@ -1,0 +1,22 @@
+{
+  "name": "finsweet",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "tailwind": "npx tailwindcss -i ./tailwind/tailwind.css -o ./css/main.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "bootstrap": "^5.3.7",
+    "install": "^0.13.0",
+    "npm": "^11.5.2",
+    "tailwind": "^4.0.0"
+  }
+}
